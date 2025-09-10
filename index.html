@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <title>CV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Editor (stânga) -->
+  <div class="editor">
+    <h2>Date personale</h2>
+    <label class="photo-upload">
+      + Adaugă fotografie
+      <input type="file" id="photo" accept="image/*" style="display: none;">
+    </label>
+
+    <input type="email" id="email" placeholder="Email">
+    <input type="text" id="phone" placeholder="Telefon">
+    <input type="text" id="address" placeholder="Adresa">
+
+    <h2>Nume</h2>
+    <textarea id="name" placeholder="Ex: Popescu Ion"></textarea>
+
+    <h2>Experiență</h2>
+    <textarea id="experience" placeholder="Ex: Dezvoltator software la firma X"></textarea>
+
+    <h2>Educație</h2>
+    <textarea id="education" placeholder="Ex: Universitatea Y, Facultatea Z"></textarea>
+
+    <h2>Competențe</h2>
+    <textarea id="skills" placeholder="Ex: HTML, CSS, JavaScript"></textarea>
+
+    <button id="download-btn">Descarcă CV PDF</button>
+  </div>
+
+  <!-- Preview (dreapta) -->
+  <div class="preview">
+    <div class="cv-left">
+      <img id="cv-photo" style="width:120px; border-radius:10px; display:block; margin-bottom:20px;">
+      <div class="cv-section">
+        <h3>Date personale</h3>
+        <div>
+            <p>
+            <span class="icon"> 
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v.217l-8 4.8-8-4.8V4zm0 1.383v6.617a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V5.383l-8 4.8-8-4.8z"/>
+                </svg>
+            </span>
+            <strong>Email:</strong> <span id="cv-email">-</span>
+        </p>
+        </div>
+        
+        <p> 
+            <span class="icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M3.654 1.328a.678.678 0 0 1 .745-.123l2.658 1.1c.27.112.436.387.39.676l-.517 3.091a.678.678 0 0 1-.603.57l-1.09.145a11.523 11.523 0 0 0 5.292 5.292l.145-1.09a.678.678 0 0 1 .57-.603l3.09-.517c.289-.046.564.12.676.39l1.1 2.658a.678.678 0 0 1-.123.745l-2.345 2.345a1.745 1.745 0 0 1-1.894.407C4.99 13.216 1.784 9.01.93 5.345a1.745 1.745 0 0 1 .406-1.894L3.654 1.328z"/>
+                </svg>
+            </span>
+            <strong>Telefon:</strong> <span id="cv-phone">-</span>
+        </p>
+        <p>
+            <span class="icon"> 
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M8 0a5 5 0 0 0-5 5c0 3.75 5 11 5 11s5-7.25 5-11a5 5 0 0 0-5-5zm0 7a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/>
+                </svg>
+            </span>
+            <strong>Adresă:</strong> <span id="cv-address">-</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="cv-right">
+      <div class="cv-header">
+        <h2 id="cv-name-right">-</h2>
+      </div>
+      <div class="cv-section">
+        <h3>Experiență</h3>
+        <div id="cv-experience">-</div>
+      </div>
+      <div class="cv-section">
+        <h3>Educație</h3>
+        <div id="cv-education">-</div>
+      </div>
+      <div class="cv-section">
+        <h3>Competențe</h3>
+        <div id="cv-skills">-</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .preview, .preview * {
+    visibility: visible;
+  }
+  .preview {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  display: flex;
+  /* height: 100vh; */
+  /* background: #f5f6fa; */
+}
+
+.editor {
+  width: 50%;
+  padding: 30px;
+  background: #ffffff;
+  border-right: 2px solid #e0e0e0;
+  overflow-y: auto;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.preview {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  background: #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.cv-left {
+  width: 35%;
+  background: #f0f0f0; /* gri */
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cv-right {
+  width: 65%;
+  padding: 20px;
+}
+
+
+h2 {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #333;
+  border-bottom: 2px solid #4caf50;
+  padding-bottom: 5px;
+}
+
+.cv-header h2 {
+      border-bottom: none;
+}
+input, textarea, button {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus, textarea:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 5px rgba(76,175,80,0.5);
+  outline: none;
+}
+
+.cv-section {
+  margin-bottom: 20px;
+}
+
+.cv-section h3 {
+  margin-bottom: 5px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 3px;
+  color: #444;
+}
+
+.photo-upload {
+  width: 120px;
+  height: 120px;
+  border: 2px dashed #aaa;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align:center;
+  margin-bottom: 20px;
+  cursor: pointer;
+  color: #777;
+  font-size: 14px;
+  background: #fafafa;
+  transition: border-color 0.2s ease;
+}
+
+.photo-upload:hover {
+  border-color: #4caf50;
+  color: #4caf50;
+}
+
+button {
+  background: #4caf50;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+#cv-experience {
+  white-space: pre-line;
+}
+
